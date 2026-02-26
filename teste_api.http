@@ -1,0 +1,13 @@
+
+//Metodo para trazer as informações
+GET http://localhost:8080/livro
+
+//Metodo para inserir as informações
+#POST http://localhost:8080/livro
+#Content-Type: application/json
+#
+#{
+#  "titulo": "A Biblioteca da Meia-Noite",
+#  "autor": "Matt Haig",
+#  "ano": 2024
+#}
