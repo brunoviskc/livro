@@ -1,6 +1,7 @@
 package com.example.livro.model;
 
 import jakarta.persistence.*;
+import org.springframework.hateoas.RepresentationModel;
 
 import java.io.Serial;
 import java.io.Serializable;
@@ -8,7 +9,7 @@ import java.util.UUID;
 
 @Entity
 @Table(name="TB_LIVROS")
-public class LivroModel implements Serializable {
+public class LivroModel extends RepresentationModel<LivroModel> implements Serializable {
 
     @Serial
     private static final long serialVersionUID = 1L;

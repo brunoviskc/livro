@@ -1,8 +1,8 @@
 
-//Metodo para trazer as informações
+#Metodo para trazer as informações
 GET http://localhost:8080/livro
-
-//Metodo para inserir as informações
+#
+#Metodo para inserir as informações
 #POST http://localhost:8080/livro
 #Content-Type: application/json
 #
@@ -11,3 +11,16 @@ GET http://localhost:8080/livro
 #  "autor": "Matt Haig",
 #  "ano": 2024
 #}
+
+#Metodo para atualizar as informações
+#PUT http://localhost:8080/livro/59d5276a-3608-47a2-a692-f609ea28e2f2
+#Content-Type: application/json
+#
+#{
+# "titulo": "A Biblioteca da Meia-Noite",
+# "autor": "Matt Haig",
+# "ano": 2021
+#}
+
+#Metodo para excluir um item.
+#DELETE http://localhost:8080/livro/59d5276a-3608-47a2-a692-f609ea28e2f2
